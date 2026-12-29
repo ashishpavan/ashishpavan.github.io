@@ -10,7 +10,7 @@ const about = {
   role: 'Software Engineer @ Microsoft',
   description:
     'Software and data engineer who builds analytics platforms, data pipelines and AI-powered reporting. Experienced across Azure, AWS, Snowflake and Databricks.',
-  resume: 'https://drive.google.com/file/d/1-GsQiisXWJQ4frQ9cDC8kRJil3AFDvos/view?usp=sharing',
+  resume: 'https://drive.google.com/file/d/1_YDR32uJq8ScblxDqyzqj0HaHME8r-VM/view?usp=sharing',
   social: {
     linkedin: 'https://www.linkedin.com/in/pavan-agarwal-0364a5144/',
     github: 'https://github.com/ashishpavan',
